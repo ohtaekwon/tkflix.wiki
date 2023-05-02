@@ -1,0 +1,9 @@
+## API
+
+## MediaType
+
+### Movie
+
+### TV
+
+

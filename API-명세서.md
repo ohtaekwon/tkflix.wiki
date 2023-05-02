@@ -1,9 +1,14 @@
 ## API
 
-## MediaType
+## Media
 
 ### Movie
 
 ### TV
 
+## Review
 
+## Person
+
+
+## Genre
